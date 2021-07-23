@@ -6,7 +6,7 @@ The Modeling Amalgamation Project (just '''amalgam''' for short) will provide im
 * [Discovery](https://github.com/eclipse/amalgam/wiki/Discovery) (inactive)
 
 ## Releases ##
-* [Releases]()
+* [Releases](https://github.com/eclipse/amalgam/releases)
 
 Even if releases might be compatible with upper Eclipse and Sirius versions as used API doesn't change that much, the table below lists which minimum versions the releases have been tested. A given amalgam release will requires at least the listed Eclipse and Sirius release installed in the targeted Eclipse.
 

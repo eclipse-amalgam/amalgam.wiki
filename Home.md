@@ -1,4 +1,4 @@
-The Modeling Amalgamation Project (just '''amalgam''' for short) will provide improved packaging, integration, and usability of Modeling project components. 
+The Modeling Amalgamation Project (just 'Amalgam' for short) will provide improved packaging, integration, and usability of Modeling project components. 
 
 # Components #
 * [Activity Explorer](https://github.com/eclipse/amalgam/wiki/Activity-Explorer)

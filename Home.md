@@ -9,5 +9,5 @@ The Modeling Amalgamation Project (just 'Amalgam' for short) will provide improv
 * [Releases](https://github.com/eclipse/amalgam/releases)
 
 ## Links ##
-* [Jenkins](https://ci.eclipse.org/amalgam)
+* [Jenkins / Build instructions](https://ci.eclipse.org/amalgam)
 * [Project page](https://projects.eclipse.org/projects/modeling.amalgam)
